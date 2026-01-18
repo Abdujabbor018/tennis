@@ -1,0 +1,81 @@
+.section-container {
+    margin-top: 200px;
+    width: 100%;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.section-text {
+    font-size: 32px;
+    color: #333;
+}
+
+.section-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.section-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background-color: rgba(141, 134, 201, 1);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.section-button:hover {
+    background-color: rgba(120, 110, 190, 1);
+}
+
+.section-card-wrapper {
+    padding: 0 10px; 
+    outline: none;
+}
+
+.section-card {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    outline: none;
+cursor: pointer;
+}
+
+.section-card-img {
+    width: 100%;
+    max-width: 285px;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+.section-card-name {
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 140%;
+    color: rgba(51, 51, 51, 1);
+    margin: 0;
+}
+
+.section-card-info {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    color: rgba(51, 51, 51, 1);
+    padding-top: 15px;
+    margin: 0;
+}
+
+.slick-list {
+    margin: 0 -10px;
+}

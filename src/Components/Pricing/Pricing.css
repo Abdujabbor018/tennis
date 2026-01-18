@@ -1,0 +1,82 @@
+.pricing {
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pricing-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-left-button {
+    width: 526px;
+    height: 60px;
+    top: 3402px;
+    left: 312px;
+    background-color: rgba(141, 134, 201, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding-left: 35px;
+    margin-top: 30px;
+}
+
+.pricing-left-button img {
+    position: relative;
+    right: 30px;
+}
+
+.pricing-left-text {
+    margin-bottom: 40px;
+}
+
+.pricing-right-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    
+}
+
+.pricing-right-button {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(141, 134, 201, 1);
+    border: none;
+}
+
+.pricing-right-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.pricing-right-bottom{
+    width: 586px;
+height: 270px;
+color: white;
+background-image: url('./img//Rectangle\ 39\ \(2\).png');
+}
+.pricing-right-bottom-text{
+    position: relative;
+    top: 200px;
+    left: 40px;
+}
+.pricing-right{
+    display: flex;
+    flex-direction: column;
+    gap: 124px;
+}

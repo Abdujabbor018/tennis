@@ -1,0 +1,39 @@
+.footer-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.footer-link{
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0%;
+
+    color: black;
+}
+.footer{
+    background-color: rgba(247, 236, 225, 1);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.footer-text{
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0%;
+color: grey
+}
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}

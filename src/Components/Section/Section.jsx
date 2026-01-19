@@ -38,7 +38,7 @@ const Section = () => {
     ]
   };
   return (
-    <div className="section">
+    <div className="section" id='Section'>
       <div className="container">
         <div className="section-container">
           <div className="section-top">

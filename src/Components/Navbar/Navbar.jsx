@@ -1,15 +1,17 @@
 import React from 'react';
 import { Link, useLocation } from "react-router-dom";
+import { NavHashLink } from 'react-router-hash-link';
 import './Navbar.css';
 import Logo from './img/Logo.png';
 import Youtube from './img/Youtube.png';
 import Wk from './img/Wk.png';
-import Play from './img/Play.png'; 
-import Arrow from './img/Arrow.png'; 
+import Play from './img/Play.png';
+import Arrow from './img/Arrow.png';
+
 
 const Navbar = () => {
-    const location = useLocation();
     
+    const location = useLocation();
     const scrollToTop = () => {
         window.scrollTo({
             top: 0,
@@ -19,24 +21,25 @@ const Navbar = () => {
 
     const isHomePage = location.pathname === "/";
     const isNewsPage = location.pathname === "/news";
+    const isAboutPage = location.pathname === "/club";
 
     return (
         <>
             <div className="navbar">
                 <div className="container">
                     <div className="navbar-container">
-                        <Link to="/" className="navbar-logo" onClick={scrollToTop}>
+                        <NavHashLink smooth to="/#top" className="navbar-logo" onClick={scrollToTop}>
                             <img src={Logo} alt="Logo" />
-                        </Link>
+                        </NavHashLink>
                         <ul className="navbar-list">
-                            <li className="navbar-item"><Link to="/" className="navbar-link" onClick={scrollToTop}>Главная</Link></li>
-                            <li className="navbar-item"><Link to="/about" className="navbar-link">О клубе</Link></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/#top" className="navbar-link" onClick={scrollToTop}>Главная</NavHashLink></li>
+                            <li className="navbar-item"><Link to="/club" className="navbar-link">О клубе</Link></li>
                             <li className="navbar-item"><Link to="/news" className="navbar-link">Новости</Link></li>
-                            <li className="navbar-item"><Link to="/services" className="navbar-link">Услуги</Link></li>
-                            <li className="navbar-item"><Link to="/kids" className="navbar-link">Детский теннис</Link></li>
-                            <li className="navbar-item"><Link to="/gallery" className="navbar-link">Галерея</Link></li>
-                            <li className="navbar-item"><Link to="/prices" className="navbar-link">Цены</Link></li>
-                            <li className="navbar-item"><Link to="/contacts" className="navbar-link">Контакты</Link></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/#Pricing" className="navbar-link">Услуги</NavHashLink></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/#Info" className="navbar-link">Спортивный клуб</NavHashLink></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/#Section" className="navbar-link">Галерея</NavHashLink></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/#Pricing" className="navbar-link">Цены</NavHashLink></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/contacts" className="navbar-link">Контакты</NavHashLink></li>
                         </ul>
                         <ul className="navbar-social">
                             <li className="navbar-social-item"><img src={Youtube} alt="Youtube" className="navbar-social-img" /></li>
@@ -47,7 +50,7 @@ const Navbar = () => {
             </div>
 
             {isHomePage && (
-                <div className="header">
+                <div className="header" id="top">
                     <div className="container">
                         <div className="header-container">
                             <h1 className="header-text">
@@ -88,6 +91,14 @@ const Navbar = () => {
                 <div className="inner-header">
                     <div className="container">
                         <h1 className="inner-header-title">Новости</h1>
+                    </div>
+                </div>
+            )}
+
+            {isAboutPage && (
+                <div className="inner-header about-header">
+                    <div className="container">
+                        <h1 className="inner-header-title">О клубе</h1>
                     </div>
                 </div>
             )}

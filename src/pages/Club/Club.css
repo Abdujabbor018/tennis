@@ -1,0 +1,49 @@
+.club-photo-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    
+}
+.club-photo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.club-photo-text{
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 140%;
+letter-spacing: 0%;
+color: rgba(51, 51, 51, 1);
+}
+
+.club-button {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(141, 134, 201, 1);
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.club-button img{
+    height: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.club-png{
+    padding-top: 50px;
+    background-image: url('./img/Rectangle\ 39\ \(9\).png');width: 1156px;
+height: 450px;
+opacity: 1;
+top: 478px;
+left: 332px;
+
+}

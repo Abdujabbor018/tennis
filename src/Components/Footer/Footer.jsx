@@ -26,22 +26,22 @@ const Footer = () => {
                                 <Link to="/" className="footer-link" onClick={scrollToTop}>Главная</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/about" className="footer-link">О клубе</Link>
+                                <Link to="/#Club" className="footer-link">О клубе</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/news" className="footer-link">Новости</Link>
+                                <Link to="/#News" className="footer-link">Новости</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/services" className="footer-link">Услуgi</Link>
+                                <Link to="/#Pricing" className="footer-link">Услуги</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/kids" className="footer-link">Детский теннис</Link>
+                                <Link to="/#Info" className="footer-link">Спортивный клуб</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/gallery" className="footer-link">Галерея</Link>
+                                <Link to="/#Section" className="footer-link">Галерея</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/prices" className="footer-link">Цены</Link>
+                                <Link to="/#Pricing" className="footer-link">Цены</Link>
                             </li>
                             <li className="footer-item">
                                 <Link to="/contacts" className="footer-link">Контакты</Link>

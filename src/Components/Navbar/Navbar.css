@@ -174,3 +174,8 @@
     bottom: 40px;
     cursor: pointer;
 }
+.about-header {
+    background-image: url('./img/background3.png'); /* Rasm manzili */
+    background-size: cover;
+    background-position: center;
+}

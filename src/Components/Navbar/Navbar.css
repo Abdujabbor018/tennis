@@ -17,7 +17,7 @@
 
 .navbar-list {
     display: flex;
-    gap: 30px;
+    gap: 40px;
     list-style: none;
 }
 
@@ -26,6 +26,10 @@
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
+}
+.navbar-link:hover{
+   text-decoration: underline;
+
 }
 
 .navbar-social {

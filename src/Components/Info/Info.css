@@ -1,68 +1,76 @@
-.info-container{
+.info-container {
     display: flex;
     justify-content: center;
     align-items: center;
     margin-top: 180px;
 }
-.info-img{
+
+.info-img {
     position: relative;
     right: -40px;
     z-index: 2;
 }
-.info-texts{
+
+.info-texts {
     width: 666px;
-height: 654px;
-background-color: rgba(247, 236, 225, 1);
-position: relative;
-right: 40px;
+    height: 654px;
+    background-color: rgba(247, 236, 225, 1);
+    position: relative;
+    right: 40px;
 }
-.info-text{
-font-weight: 700;
-font-style: Bold;
-font-size: 36px;
-line-height: 140%;
-letter-spacing: 0%;
-padding-left:130px;
-padding-top: 70px;
-padding-bottom: 20px;
-color: rgba(51, 51, 51, 1);
+
+.info-text {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    padding-left: 130px;
+    padding-top: 70px;
+    padding-bottom: 20px;
+    color: rgba(51, 51, 51, 1);
 }
-.info-text2{
-font-weight: 400;
-font-size: 14px;
-line-height: 140%;
-letter-spacing: 0%;
-padding-left:130px;
-color: rgba(51, 51, 51, 1);
+
+.info-text2 {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    padding-left: 130px;
+    color: rgba(51, 51, 51, 1);
 }
-.info-list{
-font-weight: 600;
-font-size: 21px;
-line-height: 140%;
-letter-spacing: 0%;
-color: rgba(51, 51, 51, 1);
-padding-left:130px;
-padding-top: 30px;
-margin-bottom: 10px;
+
+.info-list {
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+    padding-left: 130px;
+    padding-top: 30px;
+    margin-bottom: 10px;
 }
-.info-list-text{
-font-weight: 400;
-font-size: 14px;
-line-height: 140%;
-letter-spacing: 0%;
-color: rgba(51, 51, 51, 1);
-padding-bottom: 5px;
-margin-top: 15px;
+
+.info-list-text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+    padding-bottom: 5px;
+    margin-top: 15px;
 }
-.purple-box{
+
+.purple-box {
     width: 8px;
     height: 8px;
     background-color: rgba(141, 134, 201, 1);
-position: relative;
-top: 20px;
-flex-shrink: 0;
+    position: relative;
+    top: 20px;
+    flex-shrink: 0;
 }
-.info-item{
+
+.info-item {
     display: flex;
     gap: 20px;
 }

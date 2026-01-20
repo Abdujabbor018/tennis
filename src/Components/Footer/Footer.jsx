@@ -44,7 +44,7 @@ const Footer = () => {
                                 <Link to="/#Pricing" className="footer-link">Цены</Link>
                             </li>
                             <li className="footer-item">
-                                <Link to="/contacts" className="footer-link">Контакты</Link>
+                                <Link to="/" className="footer-link">Контакты</Link>
                             </li>
                         </ul>
                         <div className="footer-social">

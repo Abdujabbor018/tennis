@@ -39,7 +39,7 @@ const Navbar = () => {
                             <li className="navbar-item"><NavHashLink smooth to="/#Info" className="navbar-link">Спортивный клуб</NavHashLink></li>
                             <li className="navbar-item"><NavHashLink smooth to="/#Section" className="navbar-link">Галерея</NavHashLink></li>
                             <li className="navbar-item"><NavHashLink smooth to="/#Pricing" className="navbar-link">Цены</NavHashLink></li>
-                            <li className="navbar-item"><NavHashLink smooth to="/contacts" className="navbar-link">Контакты</NavHashLink></li>
+                            <li className="navbar-item"><NavHashLink smooth to="/" className="navbar-link">Контакты</NavHashLink></li>
                         </ul>
                         <ul className="navbar-social">
                             <li className="navbar-social-item"><img src={Youtube} alt="Youtube" className="navbar-social-img" /></li>

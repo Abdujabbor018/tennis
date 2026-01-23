@@ -1,27 +1,48 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link, useLocation } from "react-router-dom";
 import { NavHashLink } from 'react-router-hash-link';
 import './Navbar.css';
 import Logo from './img/Logo.png';
-import Youtube from './img/Youtube.png';
-import Wk from './img/Wk.png';
 import Play from './img/Play.png';
 import Arrow from './img/Arrow.png';
-
+import axios from "axios";
 
 const Navbar = () => {
-    
+    const [isOpen, setIsOpen] = useState(false);
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [email, setEmail] = useState("");
     const location = useLocation();
+
+    const toggleMenu = () => setIsOpen(!isOpen);
+    const closeMenu = () => setIsOpen(false);
+
     const scrollToTop = () => {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        closeMenu();
     };
 
     const isHomePage = location.pathname === "/";
     const isNewsPage = location.pathname === "/news";
     const isAboutPage = location.pathname === "/club";
+
+    const sendMessage = (e) => {
+        e.preventDefault();
+
+        const token = "8586580877:AAEazv2Y3aPuc9jNS6_ApbFDYgWfpiFf23k";
+        const chat_id = 5258999486;
+        const url = `https://api.telegram.org/bot${token}/sendMessage`;
+        const text = `📧 Yangi obunachi:\nEmail: ${email}`;
+
+        axios.post(url, { chat_id, text })
+            .then(() => {
+                alert("Ma'lumot Telegram botga yuborildi ✅");
+                setEmail("");
+                setIsModalOpen(false);
+            })
+            .catch(() => {
+                alert("Xatolik yuz berdi ❌");
+            });
+    };
 
     return (
         <>
@@ -31,20 +52,25 @@ const Navbar = () => {
                         <NavHashLink smooth to="/#top" className="navbar-logo" onClick={scrollToTop}>
                             <img src={Logo} alt="Logo" />
                         </NavHashLink>
-                        <ul className="navbar-list">
-                            <li className="navbar-item"><NavHashLink smooth to="/#top" className="navbar-link" onClick={scrollToTop}>Главная</NavHashLink></li>
-                            <li className="navbar-item"><Link to="/club" className="navbar-link">О клубе</Link></li>
-                            <li className="navbar-item"><Link to="/news" className="navbar-link">Новости</Link></li>
-                            <li className="navbar-item"><NavHashLink smooth to="/#Pricing" className="navbar-link">Услуги</NavHashLink></li>
-                            <li className="navbar-item"><NavHashLink smooth to="/#Info" className="navbar-link">Спортивный клуб</NavHashLink></li>
-                            <li className="navbar-item"><NavHashLink smooth to="/#Section" className="navbar-link">Галерея</NavHashLink></li>
-                            <li className="navbar-item"><NavHashLink smooth to="/#Pricing" className="navbar-link">Цены</NavHashLink></li>
-                            <li className="navbar-item"><NavHashLink smooth to="/" className="navbar-link">Контакты</NavHashLink></li>
+
+                        <div className={`navbar-burger ${isOpen ? 'active' : ''}`} onClick={toggleMenu}>
+                            <span></span><span></span><span></span>
+                        </div>
+
+                        <ul className={`navbar-list ${isOpen ? 'open' : ''}`}>
+                            <li><NavHashLink smooth to="/#top" className="navbar-link" onClick={scrollToTop}>Главная</NavHashLink></li>
+                            <li><Link to="/club" className="navbar-link" onClick={closeMenu}>О клубе</Link></li>
+                            <li><Link to="/news" className="navbar-link" onClick={closeMenu}>Новости</Link></li>
+                            <li><NavHashLink smooth to="/#Pricing" className="navbar-link" onClick={closeMenu}>Услуги</NavHashLink></li>
+                            <li><NavHashLink smooth to="/#Info" className="navbar-link" onClick={closeMenu}>Спортивный клуб</NavHashLink></li>
+                            <li><NavHashLink smooth to="/#Section" className="navbar-link" onClick={closeMenu}>Галерея</NavHashLink></li>
+                            <li><NavHashLink smooth to="/#Pricing" className="navbar-link" onClick={closeMenu}>Цены</NavHashLink></li>
+                            <li><NavHashLink smooth to="/" className="navbar-link" onClick={closeMenu}>Контакты</NavHashLink></li>
                         </ul>
-                        <ul className="navbar-social">
-                            <li className="navbar-social-item"><img src={Youtube} alt="Youtube" className="navbar-social-img" /></li>
-                            <li className="navbar-social-item"><img src={Wk} alt="Wk" className="navbar-social-img" /></li>
-                        </ul>
+
+                        <button className="navbar-modal" onClick={() => setIsModalOpen(true)}>
+                            Регистрация
+                        </button>
                     </div>
                 </div>
             </div>
@@ -100,6 +126,23 @@ const Navbar = () => {
                     <div className="container">
                         <h1 className="inner-header-title">О клубе</h1>
                     </div>
+                </div>
+            )}
+
+            {isModalOpen && (
+                <div className="modal-overlay" onClick={() => setIsModalOpen(false)}>
+                    <form className="modal" onClick={(e) => e.stopPropagation()} onSubmit={sendMessage}>
+                        <h2>Регистрация</h2>
+                        <input
+                            type="email"
+                            placeholder="Email"
+                            value={email}
+                            onChange={(e) => setEmail(e.target.value)}
+                            required
+                        />
+                  
+                        <button type="submit"><span>Отправить в Telegram</span></button>
+                    </form>
                 </div>
             )}
         </>

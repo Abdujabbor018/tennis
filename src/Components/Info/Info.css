@@ -74,3 +74,58 @@
     display: flex;
     gap: 20px;
 }
+
+@media (max-width: 1024px) {
+    .info-container {
+        margin-top: 100px;
+        flex-direction: column;
+    }
+    .info-texts {
+        width: 500px;
+        height: auto;
+        padding-bottom: 40px;
+    }
+    .info-text, .info-text2, .info-list {
+        padding-left: 80px;
+    }
+    .info-img {
+        width: 400px;
+            right: 0;
+            right: 30px;
+        margin-bottom: -50px; /* Rasm va matnni ustma-ust qilish uchun */
+    }
+}
+
+@media (max-width: 768px) {
+    .info-container {
+        flex-direction: column;
+        margin-top: 80px;
+    }
+    .info-img {
+        right: 0;
+        width: 90%;
+        margin-bottom: -50px; /* Rasm va matnni ustma-ust qilish uchun */
+    }
+    .info-texts {
+        right: 0;
+        width: 100%;
+        height: auto;
+        padding: 60px 20px 40px 20px;
+    }
+    .info-text, .info-text2, .info-list {
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-text {
+        font-size: 28px;
+        padding-top: 50px;
+    }
+    .info-list {
+        font-size: 18px;
+    }
+    .info-list-text br {
+        display: none; /* Mobil qurilmada majburiy qator ko'chirishni olib tashlaydi */
+    }
+}

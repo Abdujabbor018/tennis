@@ -1,22 +1,27 @@
 @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
 
-*{
-    margin: 0px;
-    padding: 0px;
-    box-sizing: border-box;
-    list-style: none;
-    text-decoration: none;
-    font-family: "Gilroy", sans-serif;
-    overflow-x: hidden;
-    scroll-behavior: smooth;
-}
-body{
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Gilroy", sans-serif;
   scroll-behavior: smooth;
 }
-.container{
-    max-width: 1290px;
-    margin: 0 auto;
+
+
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
 }
+
+
+.container {
+  max-width: 1390px;
+  margin: 0 auto;
+}
+
 @font-face {
   font-family: "Gilroy";
   src: url("./fonts/Gilroy-Regular.ttf") format("truetype");

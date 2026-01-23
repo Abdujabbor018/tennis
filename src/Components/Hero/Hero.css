@@ -33,3 +33,39 @@
     cursor: pointer;
 }
 
+@media (max-width: 1024px) {
+    .hero-container {
+        gap: 30px;
+    }
+    .hero-card1, .hero-card2, .hero-card3 {
+        width: 320px;
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-container {
+        gap: 20px;
+    }
+    .hero-card1, .hero-card2, .hero-card3 {
+        width: 45%;
+        height: 380px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .hero-card1, .hero-card2, .hero-card3 {
+        width: 100%;
+        max-width: 376px;
+        height: 400px;
+    }
+    .hero-card-text {
+        font-size: 22px;
+    }
+}
+
+

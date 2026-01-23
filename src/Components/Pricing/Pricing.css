@@ -7,6 +7,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 40px;
 }
 
 .pricing-left {
@@ -17,8 +18,6 @@
 .pricing-left-button {
     width: 526px;
     height: 60px;
-    top: 3402px;
-    left: 312px;
     background-color: rgba(141, 134, 201, 1);
     display: flex;
     justify-content: space-between;
@@ -32,6 +31,7 @@
     border-radius: 3px;
     padding-left: 35px;
     margin-top: 30px;
+    cursor: pointer;
 }
 
 .pricing-left-button img {
@@ -43,12 +43,17 @@
     margin-bottom: 40px;
 }
 
+.pricing-right {
+    display: flex;
+    flex-direction: column;
+    gap: 124px;
+}
+
 .pricing-right-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
     position: relative;
-    
 }
 
 .pricing-right-button {
@@ -56,6 +61,10 @@
     height: 45px;
     background-color: rgba(141, 134, 201, 1);
     border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .pricing-right-buttons {
@@ -64,19 +73,78 @@
     align-items: center;
     gap: 30px;
 }
-.pricing-right-bottom{
+
+.pricing-right-bottom {
     width: 586px;
-height: 270px;
-color: white;
-background-image: url('./img//Rectangle\ 39\ \(2\).png');
+    height: 270px;
+    color: white;
+    background-image: url('./img//Rectangle\ 39\ \(2\).png');
+    background-size: cover;
+    background-position: center;
 }
-.pricing-right-bottom-text{
+
+.pricing-right-bottom-text {
     position: relative;
     top: 200px;
     left: 40px;
 }
-.pricing-right{
-    display: flex;
-    flex-direction: column;
-    gap: 124px;
+
+@media (max-width: 1024px) {
+    .pricing {
+        margin-top: 100px;
+        margin-bottom: 100px;
+    }
+    .pricing-left-button {
+        width: 400px;
+        font-size: 18px;
+    }
+    .pricing-right-bottom {
+        width: 450px;
+        height: 230px;
+    }
+    .pricing-right-bottom-text {
+        top: 160px;
+    }
+    .pricing-right {
+        gap: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .pricing-left, .pricing-right {
+        width: 100%;
+    }
+    .pricing-left-button {
+        width: 100%;
+    }
+    .pricing-right-bottom {
+        width: 100%;
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pricing {
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    .pricing-left-button {
+        font-size: 16px;
+        padding-left: 15px;
+    }
+    .pricing-left-button img {
+        right: 15px;
+    }
+    .pricing-right-text {
+        font-size: 24px;
+    }
+    .pricing-right-bottom-text {
+        top: 180px;
+        left: 20px;
+        font-size: 20px;
+    }
 }

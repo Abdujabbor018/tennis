@@ -1,45 +1,125 @@
-.news-container{
+.news-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     margin-top: 160px;
 }
-.news-card{
+
+.news-card {
     width: 350px;
-height: 512px;
-border-width: 1px;
+    height: 512px;
+    border-width: 1px;
 
 }
-.news-card-date{
-font-weight: 400;
-font-size: 14px;
-line-height: 140%;
-letter-spacing: 0%;
-color: rgba(51, 51, 51, 1);
-padding-top: 15px;
+
+.news-card-date {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+    padding-top: 15px;
 }
-.news-card-text{
-font-weight: 600;
-font-size: 21px;
-line-height: 140%;
-letter-spacing: 0%;
-color: rgba(51, 51, 51, 1);
-padding-top: 20px;
+
+.news-card-text {
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+    padding-top: 20px;
 }
-.news-card-button{
+
+.news-card-button {
     width: 137px;
-height: 45px;
-gap: 10px;
-color: white;
-font-weight: 600;
-font-size: 18px;
-line-height: 140%;
-letter-spacing: 0%;
-background-color: rgba(141, 134, 201, 1);
-margin-top: 20px;
-border: none;
+    height: 45px;
+    gap: 10px;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    background-color: rgba(141, 134, 201, 1);
+    margin-top: 20px;
+    border: none;
 }
-.second-button{
+
+.second-button {
     margin-top: 50px;
+}
+
+
+
+
+@media (max-width: 1024px) {
+
+    .news-container {
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .news-card {
+        width: 320px;
+        height: auto;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .news-container {
+        justify-content: center;
+        gap: 40px;
+        margin-top: 120px;
+    }
+
+    .news-card {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .news-card-text {
+        font-size: 18px;
+    }
+
+    .second-button {
+        margin-top: 20px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .news-container {
+        margin-top: 80px;
+        gap: 30px;
+    }
+
+    .news-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .news-card-date {
+        font-size: 13px;
+    }
+
+    .news-card-text {
+        font-size: 16px;
+    }
+
+    .news-card-button {
+        width: 120px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .second-button {
+        margin-top: 20px;
+    }
+
 }
